@@ -1,0 +1,10 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "android": "2.206"
+  },
+  "version": "v0.1.0",
+  "id": "maksim.auto_bot_prototype",
+  "name": "Auto Bot Prototype",
+  "developer": "maksim"
+}
