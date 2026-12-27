@@ -4,8 +4,8 @@
 using namespace geode::prelude;
 
 class $modify(MyPlayLayer, PlayLayer) {
-    bool init(GJGameLayer* layer, bool acceptPractice, bool isEditor) {
-        if (!PlayLayer::init(layer, acceptPractice, isEditor)) return false;
+    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
         log::info("AutoBot loaded!");
         return true;
     }
