@@ -1,10 +1,11 @@
 {
-  "geode": "6.2.0",
-  "gd": {
-    "android": "2.206"
-  },
-  "version": "v0.1.0",
-  "id": "maksim.auto_bot_prototype",
-  "name": "Auto Bot Prototype",
-  "developer": "maksim"
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"version": "v0.1.0",
+	"id": "maksim.auto_bot_prototype",
+	"name": "AutoBotPrototype",
+	"developer": "maksim1244vbhj-wq",
+	"description": "Auto bot mod for Geometry Dash"
 }
